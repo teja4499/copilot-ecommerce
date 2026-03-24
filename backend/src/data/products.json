@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 79.99,
+    "description": "High-quality wireless headphones with noise cancellation",
+    "image": "https://via.placeholder.com/300x300?text=Wireless+Headphones",
+    "stock": 45
+  },
+  {
+    "id": 2,
+    "name": "USB-C Cable",
+    "price": 12.99,
+    "description": "Durable USB-C charging and data transfer cable",
+    "image": "https://via.placeholder.com/300x300?text=USB-C+Cable",
+    "stock": 120
+  },
+  {
+    "id": 3,
+    "name": "Mechanical Keyboard",
+    "price": 129.99,
+    "description": "RGB mechanical keyboard with cherry MX switches",
+    "image": "https://via.placeholder.com/300x300?text=Mechanical+Keyboard",
+    "stock": 30
+  },
+  {
+    "id": 4,
+    "name": "Portable Phone Charger",
+    "price": 34.99,
+    "description": "20000mAh portable power bank with fast charging",
+    "image": "https://via.placeholder.com/300x300?text=Phone+Charger",
+    "stock": 60
+  },
+  {
+    "id": 5,
+    "name": "4K Webcam",
+    "price": 149.99,
+    "description": "Professional 4K webcam for streaming and video calls",
+    "image": "https://via.placeholder.com/300x300?text=4K+Webcam",
+    "stock": 25
+  },
+  {
+    "id": 6,
+    "name": "Gaming Mouse",
+    "price": 59.99,
+    "description": "Ergonomic gaming mouse with DPI adjustment",
+    "image": "https://via.placeholder.com/300x300?text=Gaming+Mouse",
+    "stock": 50
+  }
+]
